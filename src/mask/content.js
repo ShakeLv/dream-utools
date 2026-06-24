@@ -6005,6 +6005,14 @@ export const contentCurd = {
         "在线内容摘要和保存，Recall - Your AI-powered knowledge base官网入口网址",
     },
     {
+      id: "b5ac54e1-7e7a-4c96-8c23-579927db9f5d",
+      icon: "https://remio.ai/favicon.ico",
+      name: "Remio",
+      link: "https://remio.ai/",
+      description:
+        "本地优先的 AI 记忆和个人知识库桌面应用，可解析文件、网页、录音、邮件、消息、图片和笔记，并通过本地索引与向量检索聚焦的个人上下文。",
+    },
+    {
       id: "042523b3-0fd9-4781-95e0-606d8cf5347c",
       icon: "https://ico.openi.cn/favicon/deerpark.ai.png",
       name: "AI大藏经",
